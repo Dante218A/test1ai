@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Plus } from 'lucide-react';
+import { ArrowDown, Plus } from 'lucide-react';
 
 interface HeroProps { }
 
