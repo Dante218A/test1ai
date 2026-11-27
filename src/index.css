@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #f4f4f5; background: #0f0f11; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+::selection { background: #ff5722; color: #fff; }
+.container-shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+.eyebrow { color: #ff7043; font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.section-title { font-family: 'Manrope', sans-serif; font-size: clamp(2.2rem, 5vw, 4.4rem); font-weight: 600; letter-spacing: -.065em; line-height: 1.02; }
+.image-zoom img { transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+.image-zoom:hover img { transform: scale(1.045); }
+.fade-up { animation: fadeUp .7s ease both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.modal-backdrop { animation: fadeIn .2s ease both; }
+.modal-panel { animation: modalIn .28s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modalIn { from { opacity: 0; transform: translateY(18px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 640px) { .container-shell { width: min(100% - 36px, 1180px); } }
